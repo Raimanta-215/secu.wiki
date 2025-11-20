@@ -71,9 +71,7 @@ end
 wr
 ```
 
-# PC_IT 
+# PC_IT & RED
 
-```bash
-ip addr
-sudo dhcpcd
-```
+voir `/etc/netplan/*.yaml`
+
