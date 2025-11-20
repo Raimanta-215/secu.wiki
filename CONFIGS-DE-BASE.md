@@ -33,7 +33,7 @@ ip access-list standard ACL_NAT
  permit 10.1.0.0 0.0.0.255
  exit
 
-ip nat inside source list ACL_NAT interface f0/1 overload
+ip nat inside source list ACL_NAT interface g0/1 overload
 
 ip dhcp pool POOL_LAN
  network 10.1.0.0 255.255.255.0
