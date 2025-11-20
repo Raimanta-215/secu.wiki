@@ -43,12 +43,14 @@ network:
 # DHCP flooding
 
 Inondation de requêtes DHCP (DHCP Flooding)
+
 La taille des adresses IP disponibles dans un serveur DHCP est limitée.
-• Le pirate inonde le serveur DHCP légitime jusqu’à ce que sa zone de
-réservation soit saturée.
+
+• Le pirate inonde le serveur DHCP légitime jusqu’à ce que sa zone de réservation soit saturée.
+
 • Il peut alors active alors un serveur DHCP non autorisé sur le segment.
-• Ce serveur DHCP non légitime répond aux requêtes des clients et fournis une adresse de
-passerelle erronée afin d'intercepter le trafic.
+
+• Ce serveur DHCP non légitime répond aux requêtes des clients et fournis une adresse de passerelle erronée afin d'intercepter le trafic.
 
 ## Situation initiale
 
